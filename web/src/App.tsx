@@ -24,15 +24,15 @@ type Lang = 'en' | 'zh'
 
 const COPY = {
   en: {
-    title: 'About Sen',
+    title: 'Eric Boakye',
     paragraphs: [
-      "I'm Sen — a creative technologist living where code meets art. I spend my days around coding, creativity, playful interaction & design, and CG work. I love studying and combining skills across different fields — to create, and to explore more possibilities.",
+      "I'm Eric Boakye Owusu-Sekyere — a web developer based in Tamale, Ghana. I build websites and small software projects, including AttendLoop, a QR attendance tool for classrooms, and I'm learning by shipping useful things people can use.",
     ],
   },
   zh: {
-    title: 'About Sen',
+    title: 'Eric Boakye',
     paragraphs: [
-      '我是 Sen——一个游走在代码与艺术之间的创意技术人。我常年和 Coding、创意、有趣的交互 & 设计、CG 创作等打交道，喜欢研究并组合不同领域的技能，来创造并探索更多可能性。',
+      '我是 Eric Boakye Owusu-Sekyere，一名来自加纳塔马利的 Web 开发者。我专注于构建网站和实用软件项目，包括课堂二维码签到工具 AttendLoop，在不断发布真实可用产品的过程中持续学习与成长。',
     ],
   },
 }
@@ -92,7 +92,7 @@ function LangToggle({ lang, onToggle }: { lang: Lang; onToggle: () => void }) {
 }
 
 export default function App() {
-  const [lang, setLang] = useState<Lang>('zh')
+  const [lang, setLang] = useState<Lang>('en')
   const { scrollY } = useScroll()
   // 作品区蒙层：以作品区顶部从视口底进入到视口中部的进度，驱动 3D 渐暗 + 模糊
   const worksRef = useRef(null)
@@ -170,12 +170,12 @@ export default function App() {
         <span className="hero-mark bl">+</span>
         <span className="hero-mark br">+</span>
         <div className="hero-meta hm-tl">
-          <span className="hm-name">Sen Zheng 郑越升</span>
-          <span>Creative Technologist</span>
+          <span className="hm-name">Eric Boakye Owusu-Sekyere</span>
+          <span>Web Developer</span>
         </div>
         <div className="hero-meta hm-tr">Portfolio — 2026</div>
-        <div className="hero-meta hm-bl">Code · Art · Play</div>
-        <div className="hero-meta hm-right">Based in Shenzhen</div>
+        <div className="hero-meta hm-bl">Web · Software · AI</div>
+        <div className="hero-meta hm-right">Based in Tamale, Ghana</div>
       </motion.div>
 
       {/* 全屏胶片噪点蒙层（multiply 混合） */}

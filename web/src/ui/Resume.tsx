@@ -1,30 +1,32 @@
 import { motion } from 'framer-motion'
-import { ZooopLogo } from './ZooopLogo'
 import { SOCIAL_ICONS } from './SocialIcons'
 import { FOCUS_POINTS } from '../data/focusPoints'
 
 const SOCIAL_LINKS = [
   {
-    id: 'douyin',
-    label: '抖音',
-    href: 'https://www.douyin.com/user/MS4wLjABAAAAlmQDgHf0NlbsjrfWENm8LyrIikxSRRq7mzlzQSIStQJkV7Ju52B6A55zw5TUDU5d',
+    id: 'ricloop',
+    label: 'RicLoop',
+    href: 'https://ricloop.site',
   },
   {
-    id: 'bilibili',
-    label: 'B站',
-    href: 'https://space.bilibili.com/275344092?spm_id_from=333.937.0.0',
+    id: 'instagram',
+    label: 'Instagram',
+    href: 'https://instagram.com/ricc.dev',
   },
   {
-    id: 'xiaohongshu',
-    label: '小红书',
-    href: 'https://www.xiaohongshu.com/user/profile/5ceba8c8000000000502fd69',
+    id: 'linkedin',
+    label: 'LinkedIn',
+    href: 'https://linkedin.com/in/ericowusu1234567',
+  },
+  {
+    id: 'mail',
+    label: 'Email',
+    href: 'mailto:eric.sekyere01@gmail.com',
   },
 ]
 
-// 履历数据（双语）。英文为译稿，可按需润色。
 interface ResumeGroup {
   heading?: string
-  logo?: string
   logoImg?: string
   sub?: string
   link?: string
@@ -41,102 +43,113 @@ interface ResumeEntry {
 }
 const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
   en: {
-    title: 'Résumé',
+    title: 'About & Résumé',
     entries: [
       {
-        period: '2013 – 2017',
-        place: 'Sun Yat-sen University',
-        role: 'B.S. in Software Engineering',
-      },
-      {
-        period: '2017 – 2020',
-        place: 'HOTSAR Studio · Shanghai',
-        role: 'Co-founder',
-        logo: { src: `${import.meta.env.BASE_URL}images/hotsar.jpg`, alt: 'HOTSAR' },
+        period: '01 · Background',
+        place: 'Tamale, Ghana',
+        role: 'Web Developer',
+        logo: { src: `${import.meta.env.BASE_URL}images/mypicture.jpg`, alt: 'Eric Boakye Owusu-Sekyere' },
         points: [
-          'Co-founder · team of 20+',
-          'Clients: Alibaba brands, Tencent, NetEase, DiDi, China Resources, McDonald’s…',
-          'Work: development / creative direction / animation / team management',
+          'Building websites and browser-based software tools',
+          'Learning by shipping real products people can use',
         ],
       },
       {
-        period: '2020 – 2025',
-        place: 'Bad Printer Studio · Shenzhen',
-        role: 'Founder',
-        logo: { src: `${import.meta.env.BASE_URL}images/bp.png`, alt: 'Bad Printer Studio' },
+        period: '02 · Approach',
+        place: 'How I Work',
+        role: 'Problem Solving & Craft',
         points: [
-          'Founder · team of 14',
-          'Clients: Honor of Kings / Trip.com / ByteDance / Kuaishou / VIVO / Tecno / Xiaomi / IM Motors…',
-          'Work: team management / creative direction / animation / development',
+          'Break work into small, clear steps and keep code readable',
+          'Test responsiveness and usability across screen sizes',
+          'Focus on simple web apps that replace repetitive tasks',
         ],
       },
       {
-        period: '2025 – Now',
-        place: 'Content Creator',
+        period: '03 · Featured Project',
+        place: 'AttendLoop',
+        role: 'QR Classroom Attendance',
+        logo: { src: `${import.meta.env.BASE_URL}images/attendqr-logo.svg`, alt: 'AttendLoop' },
+        points: [
+          'Displays a rotating QR code for classroom check-in',
+          'Students scan with their phone camera — no app or sign-in needed',
+        ],
         groups: [
           {
-            heading: '小郑还挺忙',
-            logoImg: `${import.meta.env.BASE_URL}images/buzyzheng.png`,
-            sub: 'tech-DIY creator',
-            items: ['120K on Douyin · 87K on Bilibili · 23K on Xiaohongshu'],
-            links: SOCIAL_LINKS,
+            heading: 'attend.ricloop.site',
+            link: 'https://attend.ricloop.site/',
           },
         ],
       },
       {
-        period: '2026 – Now',
-        place: 'Indie Developer',
-        groups: [{ logo: 'zooop', sub: 'AI creation platform', link: 'https://zooop.ai/' }],
+        period: '04 · Skills',
+        place: 'Web · Software · AI',
+        role: 'Core Stack & Interests',
+        points: [
+          'Web development: Semantic HTML, Modern CSS, Vanilla JS',
+          'Software engineering: Design patterns, Git, GitHub',
+          'Problem solving & AI: Exploring AI and STEM topics',
+        ],
+      },
+      {
+        period: '05 · Connect',
+        place: 'RicLoop & Social',
+        groups: [
+          {
+            heading: 'RicLoop',
+            logoImg: `${import.meta.env.BASE_URL}images/ricloop-logo.png`,
+            sub: 'ricloop.site',
+            link: 'https://ricloop.site',
+            items: ['eric.sekyere01@gmail.com · @ricc.dev'],
+            links: SOCIAL_LINKS,
+          },
+        ],
       },
     ],
   },
   zh: {
-    title: 'Résumé',
+    title: 'About & Résumé',
     entries: [
       {
-        period: '2013 – 2017',
-        place: '中山大学',
-        role: '软件工程 · 本科',
+        period: '01 · 背景',
+        place: '加纳 · 塔马利',
+        role: 'Web 开发者',
+        logo: { src: `${import.meta.env.BASE_URL}images/mypicture.jpg`, alt: 'Eric Boakye Owusu-Sekyere' },
+        points: ['专注于构建网站与基于浏览器的实用工具', '在不断发布真实可用产品的过程中持续学习'],
       },
       {
-        period: '2017 – 2020',
-        place: 'HOTSAR 工作室 · 上海',
-        role: '联合创始人',
-        logo: { src: `${import.meta.env.BASE_URL}images/hotsar.jpg`, alt: 'HOTSAR' },
-        points: [
-          '联合创始人，团队人数 20+',
-          '服务客户：阿里系品牌、腾讯、网易、滴滴、华润、麦当劳…',
-          '负责：技术开发 / 创意策划 / 动画制作 / 团队管理',
-        ],
+        period: '02 · 工作方式',
+        place: '开发与设计理念',
+        role: '解决问题与打磨细节',
+        points: ['将复杂任务拆分为清晰的小步骤，保持代码可读性', '兼顾不同屏幕尺寸下的响应式体验', '用简洁的 Web 应用替代重复性的日常工作'],
       },
       {
-        period: '2020 – 2025',
-        place: '坏打印机工作室 · 深圳',
-        role: '创始人',
-        logo: { src: `${import.meta.env.BASE_URL}images/bp.png`, alt: '坏打印机工作室' },
-        points: [
-          '创始人，团队人数 14',
-          '服务客户：王者荣耀 / 携程 / 字节 / 快手 / VIVO / 传音 / 小米…',
-          '负责：团队管理 / 创意策划 / 动画制作 / 技术开发',
-        ],
+        period: '03 · 代表项目',
+        place: 'AttendLoop',
+        role: '课堂二维码签到工具',
+        logo: { src: `${import.meta.env.BASE_URL}images/attendqr-logo.svg`, alt: 'AttendLoop' },
+        points: ['展示动态刷新的课堂签到二维码', '学生使用手机相机扫码即可签到，无需安装应用或登录'],
+        groups: [{ heading: 'attend.ricloop.site', link: 'https://attend.ricloop.site/' }],
       },
       {
-        period: '2025 – 至今',
-        place: '自媒体博主',
+        period: '04 · 技能栈',
+        place: 'Web · 软件工程 · AI',
+        role: '技术能力与探索方向',
+        points: ['Web 开发：语义化 HTML、现代 CSS、原生 JavaScript', '软件工程：设计模式、Git、GitHub', '问题解决与 AI：持续探索人工智能与 STEM 领域'],
+      },
+      {
+        period: '05 · 联系与社交',
+        place: 'RicLoop & 社交主页',
         groups: [
           {
-            heading: '小郑还挺忙',
-            logoImg: `${import.meta.env.BASE_URL}images/buzyzheng.png`,
-            sub: '科技 DIY 博主',
-            items: ['抖音 12 万 · B站 8.7 万 · 小红书 2.3 万 关注'],
+            heading: 'RicLoop',
+            logoImg: `${import.meta.env.BASE_URL}images/ricloop-logo.png`,
+            sub: 'ricloop.site',
+            link: 'https://ricloop.site',
+            items: ['eric.sekyere01@gmail.com · @ricc.dev'],
             links: SOCIAL_LINKS,
           },
         ],
-      },
-      {
-        period: '2026 – 至今',
-        place: '独立开发',
-        groups: [{ logo: 'zooop', sub: 'AI 创作平台', link: 'https://zooop.ai/' }],
       },
     ],
   },
@@ -157,24 +170,13 @@ const itemV = {
 }
 
 function Group({ group }: { group: ResumeGroup }) {
-  const heading =
-    group.logo === 'zooop' ? (
-      <a
-        className="zooop-logo-link"
-        href={group.link}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="ZOOOP"
-      >
-        <ZooopLogo className="zooop-logo" animated />
-      </a>
-    ) : group.link ? (
-      <a className="about-link" href={group.link} target="_blank" rel="noopener noreferrer">
-        {group.heading}
-      </a>
-    ) : (
-      <span>{group.heading}</span>
-    )
+  const heading = group.link ? (
+    <a className="about-link" href={group.link} target="_blank" rel="noopener noreferrer">
+      {group.heading}
+    </a>
+  ) : (
+    <span>{group.heading}</span>
+  )
 
   return (
     <motion.div className="tl-group" variants={itemV}>
